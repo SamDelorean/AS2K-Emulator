@@ -48,7 +48,7 @@ selectivos por escenario y no imponer nuevos comportamientos en boot normal.
    `/tmp/as2k-merge-static-B1hSE79L/integrated/`, **NO una segunda
    compilación MAME ni instalación**. Combina instrumentación del
    `mame-as2k-ramtrace` con PC/impresora/PM-R4 del canónico.
-3. Fusionador de 3 vías contra MAME HEAD fijado `4ad2a4b449e5c602d6533d1709538060d32bdcc2`:
+3. Fusionador de 3 vías contra MAME HEAD fijado `1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b`:
    6 conflictos en driver; 2 en `mc68hc11.cpp`; 2 en `mc68hc11.h`.
    Se identificaron y resolvieron estáticamente las colisiones de
    inicializadores, miembros, puertos, IRQ, callbacks y CPU.

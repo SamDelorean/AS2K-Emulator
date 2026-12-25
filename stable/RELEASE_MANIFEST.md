@@ -12,7 +12,7 @@ Se preservó la referencia histórica aprobada de Vontar:
 sobre la fuente original AS2K
 `36996b91053969661371dc067d49026fab367a47`.
 Donante MAME:
-`4ad2a4b449e5c602d6533d1709538060d32bdcc2`.
+`1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b`.
 
 En `stable/` se copiaron los **objetos Git originales de código fuente**
 sin volver a redactar el motor ni los menús. La instalación ASPRO

@@ -11,7 +11,7 @@ exit 2
 AS2K_REPO="https://github.com/SamDelorean/AS2K-Emulator.git"
 AS2K_COMMIT="8c2d34624c280cbc3c9d4e9df4a52ac039e41b9c"
 MAME_REPO="https://github.com/SamDelorean/mame-as3k.git"
-MAME_COMMIT="4ad2a4b449e5c602d6533d1709538060d32bdcc2"
+MAME_COMMIT="1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b"
 PREFIX=${AS2K_PREFIX:-/usr/local}
 JOBS=${AS2K_JOBS:-1}
 

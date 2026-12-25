@@ -11,7 +11,7 @@ MAME="$WORK/sources/mame-as3k"
     { echo "BLOCKED: source stage absent; run surface-native-fetch-sources.sh"; exit 2; }
 [ "$(git -C "$AS2K" rev-parse HEAD)" = 36996b91053969661371dc067d49026fab367a47 ] ||
     { echo "BLOCKED: AS2K source not VONTAR Stable pin"; exit 2; }
-[ "$(git -C "$MAME" rev-parse HEAD)" = 4ad2a4b449e5c602d6533d1709538060d32bdcc2 ] ||
+[ "$(git -C "$MAME" rev-parse HEAD)" = 1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b ] ||
     { echo "BLOCKED: MAME donor revision mismatch"; exit 2; }
 git -C "$AS2K" diff --quiet && git -C "$AS2K" diff --cached --quiet ||
     { echo "BLOCKED: AS2K sources modified; do not overwrite"; exit 2; }

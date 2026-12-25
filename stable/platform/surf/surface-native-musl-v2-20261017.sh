@@ -14,7 +14,7 @@ LOG="$L/native-musl-v2-20261017.log"
 STEP=INIT
 mkdir -p "$S" "$L"
 [ ! -e "$STATUS" ] || { echo 'BLOCKED: recovery job already attempted; no automatic retry'; exit 3; }
-finish(){ rc=$?; trap - EXIT; if [ "$rc" -eq 0 ]; then printf 'STATUS=PASS\nSTEP=%s\nAS2K=%s\nMAME=%s\n' "$STEP" 36996b91053969661371dc067d49026fab367a47 4ad2a4b449e5c602d6533d1709538060d32bdcc2 > "$STATUS"; else printf 'STATUS=FAIL\nRC=%s\nSTEP=%s\nAS2K=%s\nMAME=%s\n' "$rc" "$STEP" 36996b91053969661371dc067d49026fab367a47 4ad2a4b449e5c602d6533d1709538060d32bdcc2 > "$STATUS"; fi; }
+finish(){ rc=$?; trap - EXIT; if [ "$rc" -eq 0 ]; then printf 'STATUS=PASS\nSTEP=%s\nAS2K=%s\nMAME=%s\n' "$STEP" 36996b91053969661371dc067d49026fab367a47 1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b > "$STATUS"; else printf 'STATUS=FAIL\nRC=%s\nSTEP=%s\nAS2K=%s\nMAME=%s\n' "$rc" "$STEP" 36996b91053969661371dc067d49026fab367a47 1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b > "$STATUS"; fi; }
 trap finish EXIT
 trap 'exit 129' HUP
 trap 'exit 130' INT
@@ -27,7 +27,7 @@ printf 'STATUS=RUNNING\nSTEP=INIT\n' > "$STATUS"
 [ "$(cat "$S/sources.status")" = 'PASS SOURCES_PINNED' ] || { echo 'BLOCKED_SOURCES'; exit 2; }
 [ "$(cat "$S/build.status")" = 'FAIL EXIT=2 STEP=BUILD' ] || { echo 'BLOCKED_BUILD_STATE_CHANGED'; exit 2; }
 [ "$(git -C "$AS2K" rev-parse HEAD)" = 36996b91053969661371dc067d49026fab367a47 ] || { echo 'BLOCKED_AS2K_PIN'; exit 2; }
-[ "$(git -C "$MAME" rev-parse HEAD)" = 4ad2a4b449e5c602d6533d1709538060d32bdcc2 ] || { echo 'BLOCKED_MAME_PIN'; exit 2; }
+[ "$(git -C "$MAME" rev-parse HEAD)" = 1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b ] || { echo 'BLOCKED_MAME_PIN'; exit 2; }
 git -C "$AS2K" diff --quiet && git -C "$AS2K" diff --cached --quiet || { echo 'BLOCKED_AS2K_DIRTY'; exit 2; }
 git -C "$MAME" diff --quiet && git -C "$MAME" diff --cached --quiet || { echo 'BLOCKED_MAME_DIRTY'; exit 2; }
 [ -f "$R/scripts/surface-native-build.sh" ] || { echo 'BLOCKED_NATIVE_BUILDER_MISSING'; exit 2; }
