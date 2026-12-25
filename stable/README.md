@@ -93,7 +93,7 @@ AS2K ya operativo, preservar binario/GTK, ROM/NVRAM y configuración.
 ## Surf — Surface RT ARMv7/musl
 
 Se recuperó el procedimiento **nativo** aplicado en Surf, sin T:
-MAME `1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b`, fuente AS2K
+MAME `4ad2a4b449e5c602d6533d1709538060d32bdcc2`, fuente AS2K
 `36996b91053969661371dc067d49026fab367a47`,
 `MAKEFLAGS=ARCHITECTURE=`, `PLATFORM=arm`, `NOASM=1`,
 `FORCE_DRC_C_BACKEND=1`, `NOWERROR=1`, `OPTIMIZE=1`,

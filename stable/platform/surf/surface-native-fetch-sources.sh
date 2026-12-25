@@ -17,7 +17,7 @@ trap finish EXIT
 export GIT_TERMINAL_PROMPT=0
 # Exactly the code installed and tested on VONTAR, not subsequent UX notes.
 AS2K_PIN=36996b91053969661371dc067d49026fab367a47
-MAME_PIN=1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b
+MAME_PIN=4ad2a4b449e5c602d6533d1709538060d32bdcc2
 AS2K_URL=https://github.com/SamDelorean/AS2K-Emulator.git
 MAME_URL=https://github.com/SamDelorean/mame-as3k.git
 

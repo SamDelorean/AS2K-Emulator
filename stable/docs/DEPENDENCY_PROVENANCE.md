@@ -90,7 +90,7 @@ any firmware, DictROM, LCD-controller ROM, payload binary or NVRAM file.
 These source components were compared against installed reference hashes.
 The existing source and build provenance remains rooted in the frozen
 AS2K source commit `36996b91053969661371dc067d49026fab367a47`
-and the MAME donor `1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b`.
+and the MAME donor `4ad2a4b449e5c602d6533d1709538060d32bdcc2`.
 
 This documents **source provenance**, not a completed fresh binary release
 license audit. For formal binary redistribution, close the corresponding-source

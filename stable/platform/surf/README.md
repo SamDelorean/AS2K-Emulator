@@ -35,7 +35,7 @@ y `sys/prctl.h`.
 
 Fuentes originales fijadas:
 `AS2K-Emulator@36996b91053969661371dc067d49026fab367a47`;
-`mame-as3k@1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b`.
+`mame-as3k@4ad2a4b449e5c602d6533d1709538060d32bdcc2`.
 Utiliza `MAKEFLAGS=ARCHITECTURE=`, `PLATFORM=arm`,
 `NOASM=1`, `FORCE_DRC_C_BACKEND=1`, `NOWERROR=1`,
 `OPTIMIZE=1` y `make -j1` para reducir presión de memoria.

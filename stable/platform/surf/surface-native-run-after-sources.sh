@@ -53,7 +53,7 @@ done
 STEP=PIN_VERIFY
 [ "$(git -C "$R/sources/AS2K-Emulator" rev-parse HEAD)" = "36996b91053969661371dc067d49026fab367a47" ] ||
     { echo "BLOCKED: incorrect AS2K revision"; exit 4; }
-[ "$(git -C "$R/sources/mame-as3k" rev-parse HEAD)" = "1dc2180181a3b1a21e8761ae40b50a9f55ac4a5b" ] ||
+[ "$(git -C "$R/sources/mame-as3k" rev-parse HEAD)" = "4ad2a4b449e5c602d6533d1709538060d32bdcc2" ] ||
     { echo "BLOCKED: incorrect donor MAME revision"; exit 4; }
 [ -s "$R/sources/AS2K-Emulator/scripts/build-stable-core.sh" ] ||
     { echo "BLOCKED: missing pinned builder"; exit 4; }
