@@ -279,7 +279,7 @@ class AS2KWindow(Gtk.ApplicationWindow):
         bar.append(help_root)
         self._menu_item(help_menu, "Atajos de teclado…", self._show_shortcuts)
         help_menu.append(Gtk.SeparatorMenuItem())
-        self._menu_item(help_menu, "Acerca de AS2K Emulator", self._show_about)
+        self._menu_item(help_menu, "About AS2K Emulator", self._show_about)
 
         return bar
 
@@ -846,8 +846,16 @@ class AS2KWindow(Gtk.ApplicationWindow):
     def _show_about(self, *_args) -> None:
         dialog = Gtk.AboutDialog(transient_for=self, modal=True)
         dialog.set_program_name("AS2K Emulator")
-        dialog.set_version("R1 UI scaffold")
-        dialog.set_comments("Frontend estable para AlphaSmart 2000; motor de emulación derivado de MAME.")
+        dialog.set_version("1.0")
+        dialog.set_comments("An emulator of the AlphaSmart 2000, built on MAME with a GTK window and menus.\n"
+                            "ROMs and firmware are not included and must be supplied by the user.\n"
+                            "AlphaSmart is a trademark of its owner. This project is not affiliated with or "
+                            "endorsed by them.")
+        dialog.set_copyright("Copyright (C) 2026 Samuel Corona")
+        dialog.set_license_type(Gtk.License.GPL_2_0)
+        dialog.set_website("https://samuelcorona.ing")
+        dialog.set_website_label("samuelcorona.ing")
+        dialog.set_authors(["Samuel Corona"])
         dialog.run()
         dialog.destroy()
 
